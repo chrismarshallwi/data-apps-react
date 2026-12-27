@@ -1,16 +1,60 @@
-# React + Vite
+# React Scratchwork
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Purpose
 
-Currently, two official plugins are available:
+This repository is a hands-on React learning workspace for practicing core React concepts from scratch. It also serves as a reusable UI pattern playground for rebuilding basic interface components and data experiences.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project explores:
 
-## React Compiler
+- **Querying and displaying data** — filtering, searching, selecting records, and presenting data in reusable tables and panels
+- **Visual charts** — building UI foundations for line, bar, pie, and other chart types
+- **State** — using React state for search inputs, filters, selected layouts, and component interactions
+- **HTML structure** — composing semantic layouts and reusable React component hierarchies
+- **Tailwind CSS** — formatting interfaces with utility classes and responsive grid layouts
+- **Props** — passing values and setter functions between parent and child components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Learning Examples
 
-## Expanding the ESLint configuration
+- Search and filter controls
+- Data-table components
+- Layout and grid selection
+- Stock/symbol selection
+- Line-chart display
+- Dialogs and bubble filters
+- Reusable UI primitives such as buttons, inputs, selects, tables, and fields
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technology
+
+- React 19
+- Vite
+- Tailwind CSS
+- TanStack Table
+- Recharts
+- Base UI
+- Lucide icons
+
+## Getting Started
+
+```powershell
+npm install
+npm run dev
+```
+
+Open the local address printed by Vite in a browser.
+
+## Available Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — create a production build
+- `npm run lint` — run ESLint
+- `npm run preview` — preview the production build
+
+## Project Areas
+
+- `src/components/ui/` — reusable UI building blocks
+- `src/header/` — header controls, search, tables, and chart experiments
+- `src/table/` — strategy table examples
+- `src/body.jsx` — layout and grid composition
+- `src/App.jsx` — application-level state and component composition
+
+This is a learning repository, so components may intentionally demonstrate different approaches or remain incomplete as concepts are explored and refined.
