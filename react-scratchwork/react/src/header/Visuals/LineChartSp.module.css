@@ -1,0 +1,58 @@
+.background {
+    width: 200px;
+    height: 225px;
+    background-color:  #7974c710;
+    border: 3px solid #0808082f;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+.customTooltip {
+    font-family: 'Courier New';
+}
+
+.spTitle {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 10;
+    margin: 0.5px;
+}
+
+.expanded {
+    width: 600px;
+    height:600px;
+}
+
+.actionBtn {
+    padding: 2px 2px; 
+    font-size: 6px;
+    cursor: pointer;
+    padding-left: 1px;
+    border-radius: 5px;
+    border: 1px solid #0808082f;
+    border-color: rgb(8, 8, 8);
+}
+
+.actionBtn:hover {
+    background-color: rgb(202, 201, 201);
+}
+
+.chartHeader {
+    display: flex;
+    border-radius: 5px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: rgb(202, 201, 201);
+    border: 1px solid #0808082f;
+}
+
+.chartTitle {
+    font-size: 14px;
+    margin: 0;
+    font-family: sans-serif;
+    color: #333;
+    padding-left: 5%;
+}
+
